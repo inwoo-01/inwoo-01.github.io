@@ -1,21 +1,25 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>나의 첫 웹 페이지</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="최인우 개발자 포트폴리오 — AI 응용 개발, 자연어 처리, 금융 데이터 및 웹 서비스">
+<title>최인우 | Developer Portfolio</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header><span class="logo">My Web Page</span></header>
-  <section class="hero">
-    <h1>Welcome to My Page</h1>
-    <p>GitHub Pages로 배포한 첫 번째 웹 페이지입니다.</p>
-  </section>
-  <section class="cards">
-    <div class="card">소개</div>
-    <div class="card">프로젝트</div>
-    <div class="card">연락처</div>
-  </section>
-</body>
-</html>
+<header class="nav"><a class="brand" href="#home">INWOO<span>.</span></a><nav aria-label="주 메뉴"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="https://github.com/inwoo-01">GitHub ↗</a></nav></header>
+<main id="home">
+<section class="hero"><p class="eyebrow">DEVELOPER PORTFOLIO / 2026</p><h1>데이터를 이해하고,<br>AI를 서비스로 연결합니다<span>.</span></h1><p class="lead">최인우 · 수학 전공 / IT 복수전공 · SSAFY 16기<br>자연어 처리와 AI 응용 서비스, 금융 데이터에 관심을 두고 개발하고 있습니다.</p><a class="cta" href="#projects">프로젝트 살펴보기 ↓</a></section>
+<section id="projects"><div class="sectionhead"><p class="eyebrow">01 / SELECTED WORK</p><h2>대표 프로젝트</h2></div>
+<article class="project"><div class="number">01</div><div><p class="meta">2026.11 · AI 해커톤 · 4인 팀 · AI 개발 담당</p><h3>해봤음청년</h3><p>사회초년생이 회사 용어와 업무 지시를 이해하고, 질문과 메일 작성으로 실무 의사소통을 연습하는 AI 학습 시뮬레이션.</p><div class="tags"><span>LLM Agent</span><span>Python</span><span>Django</span><span>OpenAI API</span></div><h4>개인 기여</h4><ul><li>업무 맥락을 반영한 AI 상담 및 역할별 피드백 개발</li><li>AI 응답 검증과 서버의 업무 규칙을 분리하는 구조에 참여</li><li>업무 마감 정보 및 후속 질문 처리 개선</li></ul><p class="note">팀 프로젝트 · 코드 저장소 공개 검토 중</p></div></article>
+<article class="project"><div class="number">02</div><div><p class="meta">2025.06 · 졸업작품 · 4인 팀</p><h3>뉴스 기반 주가 예측</h3><p>한국어·영어 경제 뉴스에서 감성 정보를 추출하여 금융 시계열 예측에 활용하는 프로젝트.</p><div class="tags"><span>PyTorch</span><span>Transformers</span><span>BERT</span><span>LSTM</span></div><h4>개인 기여</h4><ul><li>KcBERT 및 FinBERT 기반 다국어 뉴스 감성 분석</li><li>256토큰 Window, 128토큰 Stride 기반 장문 처리</li><li>예측 확률 기반 감성 점수 산출 및 일별 집계</li><li>LSTM 주가 예측 실험 및 예측 방향의 한계 분석</li></ul><a class="textlink" href="https://github.com/inwoo-01/Capstone">GitHub 프로젝트 ↗</a><p class="note">LSTM 실험은 시연 자료 기준이며, 현재 저장소에서 전체 학습 과정의 재현은 불가능합니다.</p></div></article>
+</section>
+<section id="skills"><div class="sectionhead"><p class="eyebrow">02 / TECHNICAL EXPERIENCE</p><h2>기술 및 학습 경험</h2></div><div class="skillgrid">
+<article><h3>AI &amp; Data</h3><p>Python · PyTorch · Transformers · OpenAI API · Pandas · NumPy</p><small>감성 분석, 데이터 전처리, LLM 응용</small></article>
+<article><h3>Backend</h3><p>Django · Django REST Framework · SQL · SQLite</p><small>인증, ORM, REST API 학습 및 프로젝트</small></article>
+<article><h3>Frontend</h3><p>HTML · CSS · JavaScript · Vue.js · Axios</p><small>반응형 UI, 비동기 통신, SPA 학습 및 프로젝트</small></article>
+<article><h3>Collaboration</h3><p>Git · GitHub · GitLab · Notion</p><small>브랜치 기반 협업과 기술 문서화</small></article></div></section>
+<section id="about"><div class="sectionhead"><p class="eyebrow">03 / BACKGROUND</p><h2>교육 및 자격</h2></div><div class="timeline"><p><strong>SSAFY 16기</strong><span>SW·AI 교육 과정</span></p><p><strong>수학 전공 / IT 복수전공</strong><span>학부 교육</span></p><p><strong>정보처리기사</strong><span>2026.06 취득</span></p><p><strong>SQLD</strong><span>2026.12 취득</span></p></div></section>
+</main><footer><span>최인우 · Developer Portfolio</span><a href="https://github.com/inwoo-01">GitHub ↗</a></footer>
+</body></html>
